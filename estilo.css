@@ -1,0 +1,119 @@
+
+body{ font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    background-color: #E1EFEF;
+}
+
+.cabeçalho{
+    text-align: center;
+    
+}
+
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif, 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 5px;
+
+}
+
+
+
+header{
+    background-color:#1A1AB5;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 40px;
+    justify-content: center;
+    gap: 20px;
+}
+
+thead{
+    color: rgb(253, 250, 250);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    
+}
+
+tbody{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+   
+}
+
+table{
+   border-collapse: collapse;
+      margin: 20px auto;
+      background: var(--card);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 100%;
+      transition: 0.3s;}
+
+header input {
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      width: 200px;
+    }
+
+header button{
+    padding: 8px;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover {
+      background: #007b9e;
+      color: white;
+    }
+
+.container{
+     max-width: 900px;
+      margin: 30px auto;
+      text-align: center;
+    }
+
+td{
+    border: 1px solid#1A1AB5;
+    padding: 8px 15px;
+    text-align: center;
+    
+    }
+
+th{
+    border: 4px solid #1A1AB5;
+      padding: 8px 15px;
+      text-align: center;
+      background-color: #1A1AB5;
+      
+      
+    }
+
+
+   
+/* Barra de progresso */
+.progress-bar {
+  background: #e0e0e0;       /* fundo mais claro para destacar a barra */
+  border-radius: 10px;
+  overflow: hidden;
+  height: 12px;
+  width: 100px;
+  margin: 0 auto;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #1A1AB5;       /* azul do tema */
+  width: 0;                  /* será definido dinamicamente */
+  transition: width 0.6s ease-in-out;
+  border-radius: 10px;
+}
+
+
+.chart-container {
+  width: 350px;
+  margin: 30px auto;
+    }
